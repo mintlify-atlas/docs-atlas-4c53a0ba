@@ -1,133 +1,59 @@
 ---
-title: "Introduction"
-description: "Welcome to the new home for your documentation"
-icon: 'star'
+title: "Stewart Prealpha: RPG de fantasía, aventura y comedia furry"
+description: "Documentación oficial de Stewart Prealpha, un RPG aventura desarrollado en Godot 4 con estética furry, mundo medieval y humor absurdo."
 ---
 
-## Setting up
+Stewart es un videojuego indie en desarrollo activo que mezcla **aventura RPG, fantasía medieval y comedia absurda** en un mundo con estética furry e influencia de la cultura colombiana. Esta documentación cubre todo lo que necesitas para entender el juego, contribuir al proyecto y trabajar con la arquitectura técnica del prototipo.
 
-Get your documentation site up and running in minutes.
-
-<Card
-  title="Start here"
-  icon="rocket"
-  href="/quickstart"
-  horizontal
->
-  Follow our three step quickstart guide.
-</Card>
-
-## Make it yours
-
-Design a docs site that looks great and empowers your users.
-
-<Columns cols={2}>
-  <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
-  >
-    Edit your docs locally and preview them in real time.
+<CardGroup cols={2}>
+  <Card title="Introducción al proyecto" icon="dragon" href="/introduction">
+    Conoce qué es Stewart, su visión, género y el equipo detrás del juego.
   </Card>
-  <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
-  >
-    Customize the design and colors of your site to match your brand.
+  <Card title="Configurar el entorno" icon="wrench" href="/getting-started/setup">
+    Instala Godot 4, clona el repositorio y ejecuta el proyecto por primera vez.
   </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
+  <Card title="Contribuir al proyecto" icon="code-branch" href="/getting-started/contributing">
+    Aprende el flujo de ramas, convenciones de commits y cómo abrir un Pull Request.
   </Card>
-  <Card
-    title="API documentation"
-    icon="terminal"
-    href="/api-reference/introduction"
-  >
-    Auto-generate API documentation from OpenAPI specifications.
+  <Card title="El mundo de Stewart" icon="map" href="/game/world">
+    Explora los siete reinos y el universo medieval furry del juego.
   </Card>
-</Columns>
+</CardGroup>
 
-## Create beautiful pages
+## Explorar el juego
 
-Everything you need to create world-class documentation.
+<CardGroup cols={2}>
+  <Card title="Historia y narrativa" icon="book-open" href="/game/story">
+    El viaje épico de Stewart, Zarah y Gabi a través de siete reinos.
+  </Card>
+  <Card title="Personajes" icon="users" href="/game/characters">
+    Conoce a los protagonistas y su rol en la aventura.
+  </Card>
+  <Card title="Visión general del juego" icon="gamepad" href="/game/overview">
+    Género, plataformas objetivo, audiencia y estado actual del desarrollo.
+  </Card>
+  <Card title="Changelog" icon="list-check" href="/development/changelog">
+    Historial de cambios y progreso del prototipo desde noviembre de 2025.
+  </Card>
+</CardGroup>
 
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
-  >
-    Add sample code to demonstrate how to use your product.
-  </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
+## Referencia técnica
 
-## Make your content agent ready
-
-Make your docs work for humans and AI agents alike.
-
-<Columns cols={2}>
-  <Card
-    title="Prompt component"
-    icon="robot"
-    href="/agent-ready/prompt"
-  >
-    Embed shareable AI prompts readers can copy or open in Cursor.
+<CardGroup cols={2}>
+  <Card title="Sistemas de movimiento" icon="person-running" href="/systems/movement">
+    Sistema de movimiento en fila para múltiples personajes con estados Idle, Walk y Run.
   </Card>
-  <Card
-    title="Visibility"
-    icon="eye"
-    href="/agent-ready/visibility"
-  >
-    Show different content to humans and agents reading your docs.
+  <Card title="Arquitectura del proyecto" icon="sitemap" href="/architecture/project-structure">
+    Estructura de carpetas, addons y convenciones del código fuente en Godot 4.
   </Card>
-  <Card
-    title="Contextual menu"
-    icon="bolt"
-    href="/agent-ready/contextual"
-  >
-    Give readers one-click access to Claude, ChatGPT, Cursor, and more.
+  <Card title="Máquina de estados" icon="diagram-project" href="/architecture/state-machine">
+    Sistema modular de StateMachine y BaseState que controla el comportamiento de los personajes.
   </Card>
-  <Card
-    title="AI coding tools"
-    icon="wand-magic-sparkles"
-    href="/ai-tools/claude-code"
-  >
-    Set up Claude Code, Cursor, or Windsurf with Mintlify's skill.
+  <Card title="Autoloads (Singletons)" icon="layer-group" href="/architecture/autoloads">
+    Gestores globales para música, escenas, banderas y estadísticas del jugador.
   </Card>
-</Columns>
+</CardGroup>
 
-## Need inspiration?
-
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+<Note>
+  Stewart está en fase de **prototipo activo**. El código y los sistemas descritos en esta documentación corresponden a la versión prealpha y pueden cambiar con el avance del desarrollo.
+</Note>
